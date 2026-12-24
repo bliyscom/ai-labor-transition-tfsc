@@ -1,0 +1,5 @@
+income_level,n_countries,median_tax_gdp,median_gdp_pc_ppp,median_inflation,median_internet_pct,median_rd_gdp,median_ict_exports_pct
+High income,86,19.86,60315.0,2.36,93.9,1.5,8.2
+Upper middle income,59,16.85,20737.0,3.31,82.4,0.28,5.4
+Lower middle income,47,13.92,7431.0,3.82,56.5,0.13,4.3
+Low income,25,12.63,2236.0,6.7,20.5,0.16,7.4

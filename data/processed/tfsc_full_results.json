@@ -1,0 +1,453 @@
+{
+  "counts": {
+    "wdi_economies": 217,
+    "imf_aipi_matched": 165,
+    "ilo_country_exposure_matched": 152,
+    "full_clustering_complete_cases": 105
+  },
+  "ilo_task_meta": {
+    "total_tasks": 3265,
+    "total_occ_4d": 427,
+    "mean_task_score_2023": 0.2987,
+    "mean_task_score_2025": 0.2941,
+    "occ_potential25_counts": {
+      "Not Exposed": 231,
+      "Minimal Exposure": 84,
+      "Exposed: Gradient 2": 44,
+      "Exposed: Gradient 3": 38,
+      "Exposed: Gradient 1": 17,
+      "Exposed: Gradient 4": 13
+    },
+    "isco1_table": [
+      {
+        "isco1": "1",
+        "label1d": "1 - Managers",
+        "n_occs_4d": 30,
+        "mean_score_2023": 0.321,
+        "mean_score_2025": 0.361,
+        "sd_2025": 0.0843,
+        "exposed_share_25": 0.2,
+        "high_exp_share_25": 0.0,
+        "minimal_share_25": 0.6667
+      },
+      {
+        "isco1": "2",
+        "label1d": "2 - Professionals",
+        "n_occs_4d": 92,
+        "mean_score_2023": 0.3693,
+        "mean_score_2025": 0.3863,
+        "sd_2025": 0.0903,
+        "exposed_share_25": 0.4239,
+        "high_exp_share_25": 0.2174,
+        "minimal_share_25": 0.2826
+      },
+      {
+        "isco1": "3",
+        "label1d": "3 - Technicians and associate professionals",
+        "n_occs_4d": 82,
+        "mean_score_2023": 0.3652,
+        "mean_score_2025": 0.346,
+        "sd_2025": 0.1001,
+        "exposed_share_25": 0.3415,
+        "high_exp_share_25": 0.122,
+        "minimal_share_25": 0.2439
+      },
+      {
+        "isco1": "4",
+        "label1d": "4 - Clerical support workers",
+        "n_occs_4d": 29,
+        "mean_score_2023": 0.6221,
+        "mean_score_2025": 0.5355,
+        "sd_2025": 0.0993,
+        "exposed_share_25": 0.9655,
+        "high_exp_share_25": 0.6897,
+        "minimal_share_25": 0.0345
+      },
+      {
+        "isco1": "5",
+        "label1d": "5 - Service and sales workers",
+        "n_occs_4d": 39,
+        "mean_score_2023": 0.2833,
+        "mean_score_2025": 0.2556,
+        "sd_2025": 0.1113,
+        "exposed_share_25": 0.1795,
+        "high_exp_share_25": 0.0256,
+        "minimal_share_25": 0.2051
+      },
+      {
+        "isco1": "6",
+        "label1d": "6 - Skilled agricultural, forestry and fishery workers",
+        "n_occs_4d": 18,
+        "mean_score_2023": 0.1817,
+        "mean_score_2025": 0.1639,
+        "sd_2025": 0.0894,
+        "exposed_share_25": 0.0,
+        "high_exp_share_25": 0.0,
+        "minimal_share_25": 0.0
+      },
+      {
+        "isco1": "7",
+        "label1d": "7 - Craft and related trades workers",
+        "n_occs_4d": 65,
+        "mean_score_2023": 0.1555,
+        "mean_score_2025": 0.1658,
+        "sd_2025": 0.0608,
+        "exposed_share_25": 0.0154,
+        "high_exp_share_25": 0.0,
+        "minimal_share_25": 0.0308
+      },
+      {
+        "isco1": "8",
+        "label1d": "8 - Plant and machine operators, and assemblers",
+        "n_occs_4d": 39,
+        "mean_score_2023": 0.2103,
+        "mean_score_2025": 0.1979,
+        "sd_2025": 0.0769,
+        "exposed_share_25": 0.0256,
+        "high_exp_share_25": 0.0,
+        "minimal_share_25": 0.1538
+      },
+      {
+        "isco1": "9",
+        "label1d": "9 - Elementary occupations",
+        "n_occs_4d": 33,
+        "mean_score_2023": 0.1424,
+        "mean_score_2025": 0.1491,
+        "sd_2025": 0.0536,
+        "exposed_share_25": 0.0606,
+        "high_exp_share_25": 0.0,
+        "minimal_share_25": 0.0303
+      }
+    ]
+  },
+  "ilo_by_income_group": {
+    "High income": {
+      "n": 54,
+      "mean_score_2025": 0.302,
+      "mean_score_2023": 0.31,
+      "mean_exposed_pct": 27.965,
+      "mean_high_exp_pct": 12.884,
+      "mean_clerical_pct": 8.611,
+      "mean_agri_pct": 2.442
+    },
+    "Low income": {
+      "n": 18,
+      "mean_score_2025": 0.197,
+      "mean_score_2023": 0.209,
+      "mean_exposed_pct": 7.641,
+      "mean_high_exp_pct": 2.175,
+      "mean_clerical_pct": 0.813,
+      "mean_agri_pct": 50.105
+    },
+    "Lower middle income": {
+      "n": 36,
+      "mean_score_2025": 0.219,
+      "mean_score_2023": 0.229,
+      "mean_exposed_pct": 11.826,
+      "mean_high_exp_pct": 4.106,
+      "mean_clerical_pct": 2.38,
+      "mean_agri_pct": 31.838
+    },
+    "Upper middle income": {
+      "n": 44,
+      "mean_score_2025": 0.253,
+      "mean_score_2023": 0.262,
+      "mean_exposed_pct": 18.998,
+      "mean_high_exp_pct": 7.939,
+      "mean_clerical_pct": 5.759,
+      "mean_agri_pct": 13.269
+    }
+  },
+  "selection_bias_diagnostics": {
+    "log_gdp_pc_ppp": {
+      "mean_included": 9.98,
+      "mean_excluded": 9.76,
+      "n_in": 105,
+      "n_out": 94,
+      "welch_t": 1.366,
+      "p_val": 0.17343
+    },
+    "internet_users_pct": {
+      "mean_included": 74.17,
+      "mean_excluded": 69.33,
+      "n_in": 105,
+      "n_out": 87,
+      "welch_t": 1.297,
+      "p_val": 0.19615
+    },
+    "electricity_pct": {
+      "mean_included": 89.21,
+      "mean_excluded": 88.38,
+      "n_in": 105,
+      "n_out": 110,
+      "welch_t": 0.286,
+      "p_val": 0.77496
+    },
+    "inflation_cpi": {
+      "mean_included": 7.55,
+      "mean_excluded": 10.39,
+      "n_in": 105,
+      "n_out": 80,
+      "welch_t": -0.646,
+      "p_val": 0.51908
+    }
+  },
+  "pca_adaptive_capacity_wdi_only": {
+    "n": 105,
+    "cols": [
+      "log_gdp_pc_ppp",
+      "tax_to_gdp",
+      "electricity_pct",
+      "internet_users_pct"
+    ],
+    "explained_variance_ratio": [
+      0.7085,
+      0.2237,
+      0.049,
+      0.0188
+    ],
+    "eigenvalues": [
+      2.8612,
+      0.9032,
+      0.1979,
+      0.0761
+    ],
+    "pc1_loadings": {
+      "log_gdp_pc_ppp": 0.5588,
+      "tax_to_gdp": 0.251,
+      "electricity_pct": 0.5412,
+      "internet_users_pct": 0.5761
+    }
+  },
+  "clustering_metrics_k2_to_k6": {
+    "2": {
+      "silhouette": 0.4992,
+      "calinski_harabasz": 122.38,
+      "davies_bouldin": 0.7892,
+      "bootstrap_ari_mean": 0.9487,
+      "bootstrap_ari_sd": 0.104,
+      "kmeans_vs_ward_ari": 0.597
+    },
+    "3": {
+      "silhouette": 0.3868,
+      "calinski_harabasz": 115.03,
+      "davies_bouldin": 0.9151,
+      "bootstrap_ari_mean": 0.8692,
+      "bootstrap_ari_sd": 0.0943,
+      "kmeans_vs_ward_ari": 0.5439
+    },
+    "4": {
+      "silhouette": 0.4059,
+      "calinski_harabasz": 100.01,
+      "davies_bouldin": 0.9132,
+      "bootstrap_ari_mean": 0.7847,
+      "bootstrap_ari_sd": 0.1898,
+      "kmeans_vs_ward_ari": 0.6122
+    },
+    "5": {
+      "silhouette": 0.3534,
+      "calinski_harabasz": 94.89,
+      "davies_bouldin": 0.9783,
+      "bootstrap_ari_mean": 0.6545,
+      "bootstrap_ari_sd": 0.1685,
+      "kmeans_vs_ward_ari": 0.6341
+    },
+    "6": {
+      "silhouette": 0.3587,
+      "calinski_harabasz": 94.32,
+      "davies_bouldin": 0.8844,
+      "bootstrap_ari_mean": 0.7449,
+      "bootstrap_ari_sd": 0.1446,
+      "kmeans_vs_ward_ari": 0.5307
+    }
+  },
+  "k4_cluster_summary": {
+    "0": {
+      "n": 44,
+      "mean_exp_pct": 27.928,
+      "mean_exp_score25": 0.302,
+      "mean_tax_gdp": 21.035,
+      "mean_log_gdp": 11.0,
+      "mean_elec": 99.925,
+      "mean_internet": 92.445,
+      "mean_inflation": 3.693,
+      "mean_aipi": 0.652,
+      "mean_pc1": 1.346,
+      "mean_ict_exp": 15.405
+    },
+    "1": {
+      "n": 6,
+      "mean_exp_pct": 14.255,
+      "mean_exp_score25": 0.23,
+      "mean_tax_gdp": 28.001,
+      "mean_log_gdp": 9.176,
+      "mean_elec": 79.933,
+      "mean_internet": 57.88,
+      "mean_inflation": 2.014,
+      "mean_aipi": 0.395,
+      "mean_pc1": -0.612,
+      "mean_ict_exp": 1.95
+    },
+    "2": {
+      "n": 20,
+      "mean_exp_pct": 8.147,
+      "mean_exp_score25": 0.2,
+      "mean_tax_gdp": 12.332,
+      "mean_log_gdp": 8.28,
+      "mean_elec": 52.82,
+      "mean_internet": 29.69,
+      "mean_inflation": 13.23,
+      "mean_aipi": 0.324,
+      "mean_pc1": -3.007,
+      "mean_ict_exp": 9.882
+    },
+    "3": {
+      "n": 35,
+      "mean_exp_pct": 16.613,
+      "mean_exp_score25": 0.242,
+      "mean_tax_gdp": 13.334,
+      "mean_log_gdp": 9.813,
+      "mean_elec": 98.123,
+      "mean_internet": 79.418,
+      "mean_inflation": 10.1,
+      "mean_aipi": 0.457,
+      "mean_pc1": 0.132,
+      "mean_ict_exp": 8.807
+    }
+  },
+  "ols_ilo_exposure_determinants": {
+    "n": 134,
+    "r2": 0.8105,
+    "adj_r2": 0.8031,
+    "vifs": {
+      "log_gdp_pc_ppp": 3.775,
+      "tertiary_enroll": 2.435,
+      "electricity_pct": 2.21,
+      "urban_pct": 2.019,
+      "ict_service_exports_pct": 1.05
+    },
+    "params": {
+      "intercept": {
+        "coef": -36.0709,
+        "se_hc3": 4.2556,
+        "t_stat": -8.476,
+        "p_val": 0.0
+      },
+      "log_gdp_pc_ppp": {
+        "coef": 4.8635,
+        "se_hc3": 0.6283,
+        "t_stat": 7.74,
+        "p_val": 0.0
+      },
+      "tertiary_enroll": {
+        "coef": 0.0135,
+        "se_hc3": 0.0177,
+        "t_stat": 0.763,
+        "p_val": 0.44699
+      },
+      "electricity_pct": {
+        "coef": 0.0162,
+        "se_hc3": 0.0287,
+        "t_stat": 0.563,
+        "p_val": 0.57431
+      },
+      "urban_pct": {
+        "coef": 0.0824,
+        "se_hc3": 0.0231,
+        "t_stat": 3.573,
+        "p_val": 0.0005
+      },
+      "ict_service_exports_pct": {
+        "coef": 0.0219,
+        "se_hc3": 0.0285,
+        "t_stat": 0.77,
+        "p_val": 0.44295
+      }
+    }
+  },
+  "ols_ilo_exposure_with_informality": null,
+  "ols_rd_reinstatement_capacity": {
+    "n": 94,
+    "r2": 0.3528,
+    "adj_r2": 0.3237,
+    "vifs": {
+      "log_gdp_pc_ppp": 3.615,
+      "tax_to_gdp": 1.093,
+      "tertiary_enroll": 2.3,
+      "fixed_bb_per100": 3.474
+    },
+    "params": {
+      "intercept": {
+        "coef": -2.1535,
+        "se_hc3": 1.7514,
+        "t_stat": -1.23,
+        "p_val": 0.2221
+      },
+      "log_gdp_pc_ppp": {
+        "coef": 0.2141,
+        "se_hc3": 0.1914,
+        "t_stat": 1.119,
+        "p_val": 0.26634
+      },
+      "tax_to_gdp": {
+        "coef": 0.0177,
+        "se_hc3": 0.0162,
+        "t_stat": 1.094,
+        "p_val": 0.27691
+      },
+      "tertiary_enroll": {
+        "coef": -0.0022,
+        "se_hc3": 0.0056,
+        "t_stat": -0.389,
+        "p_val": 0.69785
+      },
+      "fixed_bb_per100": {
+        "coef": 0.0333,
+        "se_hc3": 0.0123,
+        "t_stat": 2.706,
+        "p_val": 0.00815
+      }
+    }
+  },
+  "twoway_fe_panel_inflation": {
+    "n_obs": 980,
+    "n_countries": 132,
+    "years": "2016-2024",
+    "r2_within": 0.3755,
+    "params": {
+      "delta_m2_gdp": {
+        "coef": -0.1624,
+        "se_cluster": 0.0444,
+        "t_stat": -3.66,
+        "p_val": 0.00036
+      },
+      "tax_to_gdp": {
+        "coef": -0.0036,
+        "se_cluster": 0.0016,
+        "t_stat": -2.289,
+        "p_val": 0.02368
+      },
+      "gdp_growth": {
+        "coef": -0.152,
+        "se_cluster": 0.0486,
+        "t_stat": -3.125,
+        "p_val": 0.00219
+      },
+      "log_gdp_pc_ppp": {
+        "coef": 3.1205,
+        "se_cluster": 2.577,
+        "t_stat": 1.211,
+        "p_val": 0.22811
+      }
+    }
+  },
+  "monte_carlo_prop1": {
+    "n_draws": 1000,
+    "prob_wage_compression_flexible": 0.644,
+    "prob_wage_compression_rigid": 0.724,
+    "median_dw_flexible_pct": -0.806,
+    "median_dw_rigid_pct": -1.596,
+    "p5_dw_rigid_pct": -5.287,
+    "p95_dw_flexible_pct": 2.775
+  }
+}
